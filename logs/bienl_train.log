@@ -1,0 +1,20 @@
+[11:34:19] training on 17950 instances; hard negatives from ['hyb']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5743.15it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[11:41:26] epoch 0 step 50/562 loss 0.8014 in-batch acc 0.751 docs/batch 128 (415s)
+[11:48:26] epoch 0 step 100/562 loss 0.3495 in-batch acc 0.807 docs/batch 128 (835s)
+[11:55:21] epoch 0 step 150/562 loss 0.3130 in-batch acc 0.822 docs/batch 127 (1250s)
+[12:02:19] epoch 0 step 200/562 loss 0.2746 in-batch acc 0.840 docs/batch 128 (1668s)
+[12:09:21] epoch 0 step 250/562 loss 0.3068 in-batch acc 0.829 docs/batch 128 (2090s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.59s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.59s/it]
+[12:13:43] saved checkpoint after epoch 0 to outputs/models/bienc_e5l (2352s)
+[12:16:26] epoch 1 step 300/562 loss 0.2416 in-batch acc 0.862 docs/batch 128 (2515s)
+[12:23:37] epoch 1 step 350/562 loss 0.2420 in-batch acc 0.852 docs/batch 127 (2946s)
+[12:30:45] epoch 1 step 400/562 loss 0.2404 in-batch acc 0.855 docs/batch 128 (3373s)
+[12:37:54] epoch 1 step 450/562 loss 0.2277 in-batch acc 0.868 docs/batch 128 (3802s)
+[12:44:59] epoch 1 step 500/562 loss 0.2430 in-batch acc 0.853 docs/batch 128 (4228s)
+[12:52:03] epoch 1 step 550/562 loss 0.2361 in-batch acc 0.864 docs/batch 128 (4651s)
+[12:53:41] epoch 1 step 562/562 loss 0.2140 in-batch acc 0.871 docs/batch 60 (4750s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.77s/it]
+[12:53:52] saved checkpoint after epoch 1 to outputs/models/bienc_e5l (4761s)
