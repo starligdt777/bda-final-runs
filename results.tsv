@@ -1,2 +1,8 @@
 2026-12-18 04:19:32	bm25	train	R@1=0.2335 R@5=0.4243 R@10=0.5240 R@20=0.6280 R@50=0.7643 R@100=0.8479 R@200=0.9092 MRR=0.3303	k1=6.0 b=1.0 title_w=6.0 qtf=raw stem=True
 2026-12-18 04:19:37	bm25	dev	R@1=0.2420 R@5=0.4341 R@10=0.5337 R@20=0.6346 R@50=0.7644 R@100=0.8498 R@200=0.9083 MRR=0.3380	k1=6.0 b=1.0 title_w=6.0 qtf=raw stem=True
+2026-12-18 04:36:45	debug-e5b_zs-concat	dev	R@1=0.0312 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0344	model=intfloat/e5-base-v2 agg=concat
+2026-12-18 04:36:45	debug-e5b_zs-mean	dev	R@1=0.0156 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0273	model=intfloat/e5-base-v2 agg=mean
+2026-12-18 04:36:45	debug-e5b_zs-max	dev	R@1=0.0469 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0469	model=intfloat/e5-base-v2 agg=max
+2026-12-18 04:37:18	debug-bienc	dev	R@1=0.0312 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0391	model=outputs/models/debug_bienc agg=concat
+2026-12-18 04:37:41	debug-rr	dev	R@1=0.0000 R@5=0.1562 R@10=0.4062 R@20=0.6875 MRR=0.0957	model=outputs/models/debug_rr cand=bm25 depth=20
+2026-12-18 04:37:46	debug-fuse	dev	R@1=0.2424 R@5=0.4341 R@10=0.5337 R@20=0.6346 R@50=0.7644 R@100=0.8498 R@200=0.9083 MRR=0.3384	fuse=['bm25'] w=[1.0] method=z

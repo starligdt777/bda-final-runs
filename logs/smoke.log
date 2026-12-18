@@ -1,0 +1,41 @@
+torch 2.10.0+cu128 cuda True NVIDIA L4 transformers 5.20.2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5487.87it/s]
+catalog:   0%|          | 0/10 [00:00<?, ?it/s]catalog: 100%|██████████| 10/10 [00:08<00:00,  1.18it/s]
+queries:   0%|          | 0/1 [00:00<?, ?it/s]queries: 100%|██████████| 1/1 [00:00<00:00,  3.69it/s]
+[04:36:45] [debug] dev: gold within limited catalog = 0.047
+[04:36:45] debug-e5b_zs-concat [dev] R@1=0.0312 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0344 model=intfloat/e5-base-v2 agg=concat
+reviews:   0%|          | 0/2 [00:00<?, ?it/s]reviews: 100%|██████████| 2/2 [00:00<00:00,  5.59it/s]
+[04:36:45] [debug] dev: gold within limited catalog = 0.047
+[04:36:45] debug-e5b_zs-mean [dev] R@1=0.0156 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0273 model=intfloat/e5-base-v2 agg=mean
+[04:36:45] [debug] dev: gold within limited catalog = 0.047
+[04:36:45] debug-e5b_zs-max [dev] R@1=0.0469 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0469 model=intfloat/e5-base-v2 agg=max
+[04:36:55] training on 256 instances; hard negatives from ['bm25']
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5487.08it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[04:37:03] epoch 0 step 1/4 loss 1.1368 in-batch acc 0.750 docs/batch 32 (7s)
+[04:37:04] epoch 0 step 2/4 loss 0.8958 in-batch acc 0.750 docs/batch 32 (8s)
+[04:37:05] epoch 0 step 3/4 loss 0.6563 in-batch acc 0.875 docs/batch 32 (8s)
+[04:37:05] epoch 0 step 4/4 loss 0.5418 in-batch acc 0.812 docs/batch 32 (9s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.89it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.89it/s]
+[04:37:06] saved checkpoint after epoch 0 to outputs/models/debug_bienc (9s)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5938.57it/s]
+catalog:   0%|          | 0/10 [00:00<?, ?it/s]catalog: 100%|██████████| 10/10 [00:03<00:00,  2.74it/s]
+queries:   0%|          | 0/1 [00:00<?, ?it/s]queries: 100%|██████████| 1/1 [00:00<00:00,  3.67it/s]
+[04:37:18] [debug] dev: gold within limited catalog = 0.047
+[04:37:18] debug-bienc [dev] R@1=0.0312 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0391 model=outputs/models/debug_bienc agg=concat
+[04:37:26] training reranker on 64 groups (1 gold + 15 negatives from top-50 of 'bm25'), loss=listwise
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 5580.52it/s]
+[04:37:29] epoch 0 step 1/4 loss 3.3051 group top1 acc 0.000 (2s)
+[04:37:30] epoch 0 step 2/4 loss 3.8332 group top1 acc 0.000 (2s)
+[04:37:30] epoch 0 step 3/4 loss 2.8219 group top1 acc 0.250 (3s)
+[04:37:31] epoch 0 step 4/4 loss 3.9082 group top1 acc 0.000 (3s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.80it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.79it/s]
+[04:37:31] saved checkpoint after epoch 0 to outputs/models/debug_rr (3s)
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 5633.47it/s]
+[04:37:39] [dev] scoring 640 pairs
+rerank dev:   0%|          | 0/3 [00:00<?, ?it/s]rerank dev: 100%|██████████| 3/3 [00:01<00:00,  1.59it/s]
+[04:37:41] debug-rr [dev] R@1=0.0000 R@5=0.1562 R@10=0.4062 R@20=0.6875 MRR=0.0957 model=outputs/models/debug_rr cand=bm25 depth=20
+[04:37:46] debug-fuse [dev] R@1=0.2424 R@5=0.4341 R@10=0.5337 R@20=0.6346 R@50=0.7644 R@100=0.8498 R@200=0.9083 MRR=0.3384 fuse=['bm25'] w=[1.0] method=z
+smoke test OK
