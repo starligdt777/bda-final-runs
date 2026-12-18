@@ -6,3 +6,6 @@
 2026-12-18 04:37:18	debug-bienc	dev	R@1=0.0312 R@5=0.0469 R@10=0.0469 R@20=0.0469 R@50=0.0469 R@100=0.0469 R@200=0.0469 MRR=0.0391	model=outputs/models/debug_bienc agg=concat
 2026-12-18 04:37:41	debug-rr	dev	R@1=0.0000 R@5=0.1562 R@10=0.4062 R@20=0.6875 MRR=0.0957	model=outputs/models/debug_rr cand=bm25 depth=20
 2026-12-18 04:37:46	debug-fuse	dev	R@1=0.2424 R@5=0.4341 R@10=0.5337 R@20=0.6346 R@50=0.7644 R@100=0.8498 R@200=0.9083 MRR=0.3384	fuse=['bm25'] w=[1.0] method=z
+2026-12-18 04:40:24	e5b_zs-concat	dev	R@1=0.2263 R@5=0.4224 R@10=0.5224 R@20=0.6190 R@50=0.7576 R@100=0.8439 R@200=0.9146 MRR=0.3255	model=intfloat/e5-base-v2 agg=concat
+2026-12-18 04:40:34	e5b_zs-mean	dev	R@1=0.1571 R@5=0.3395 R@10=0.4405 R@20=0.5546 R@50=0.7044 R@100=0.8073 R@200=0.8878 MRR=0.2499	model=intfloat/e5-base-v2 agg=mean
+2026-12-18 04:40:34	e5b_zs-max	dev	R@1=0.1776 R@5=0.3380 R@10=0.4395 R@20=0.5434 R@50=0.6776 R@100=0.7785 R@200=0.8678 MRR=0.2648	model=intfloat/e5-base-v2 agg=max
