@@ -1,0 +1,36 @@
+[08:47:02] training reranker on 17950 groups (1 gold + 15 negatives from top-50 of 'hyb2'), loss=listwise
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5251.79it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: outputs/models/bienc_e5b_r2
+Key               | Status  | 
+------------------+---------+-
+classifier.weight | MISSING | 
+classifier.bias   | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[08:50:59] epoch 0 step 100/2244 loss 2.7722 group top1 acc 0.089 (236s)
+[08:54:53] epoch 0 step 200/2244 loss 2.7718 group top1 acc 0.081 (471s)
+[08:58:50] epoch 0 step 300/2244 loss 2.7721 group top1 acc 0.081 (707s)
+[09:02:41] epoch 0 step 400/2244 loss 2.7548 group top1 acc 0.085 (938s)
+[09:06:35] epoch 0 step 500/2244 loss 2.7260 group top1 acc 0.106 (1172s)
+[09:10:32] epoch 0 step 600/2244 loss 2.7023 group top1 acc 0.124 (1409s)
+[09:14:22] epoch 0 step 700/2244 loss 2.5890 group top1 acc 0.193 (1639s)
+[09:18:15] epoch 0 step 800/2244 loss 2.3591 group top1 acc 0.270 (1872s)
+[09:22:10] epoch 0 step 900/2244 loss 2.2933 group top1 acc 0.319 (2107s)
+[09:26:04] epoch 0 step 1000/2244 loss 2.1378 group top1 acc 0.357 (2341s)
+[09:30:00] epoch 0 step 1100/2244 loss 2.0657 group top1 acc 0.391 (2577s)
+[09:33:52] epoch 0 step 1200/2244 loss 2.0901 group top1 acc 0.390 (2809s)
+[09:37:50] epoch 0 step 1300/2244 loss 2.0190 group top1 acc 0.380 (3047s)
+[09:41:46] epoch 0 step 1400/2244 loss 2.0405 group top1 acc 0.386 (3283s)
+[09:45:39] epoch 0 step 1500/2244 loss 1.9795 group top1 acc 0.405 (3516s)
+[09:49:35] epoch 0 step 1600/2244 loss 1.9567 group top1 acc 0.410 (3752s)
+[09:53:31] epoch 0 step 1700/2244 loss 2.0057 group top1 acc 0.406 (3988s)
+[09:57:27] epoch 0 step 1800/2244 loss 1.9675 group top1 acc 0.424 (4224s)
+[10:01:23] epoch 0 step 1900/2244 loss 1.8651 group top1 acc 0.429 (4460s)
+[10:05:20] epoch 0 step 2000/2244 loss 1.9286 group top1 acc 0.417 (4697s)
+[10:09:17] epoch 0 step 2100/2244 loss 1.8616 group top1 acc 0.449 (4934s)
+[10:13:14] epoch 0 step 2200/2244 loss 1.9199 group top1 acc 0.420 (5171s)
+[10:14:56] epoch 0 step 2244/2244 loss 1.9632 group top1 acc 0.395 (5273s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.82it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.82it/s]
+[10:14:57] saved checkpoint after epoch 0 to outputs/models/rr_e5b (5274s)
