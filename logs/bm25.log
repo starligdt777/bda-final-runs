@@ -1,0 +1,5 @@
+[04:18:49] BM25 index: 50000 docs, vocab 82581 (8s)
+[04:19:32] bm25 [train] R@1=0.2335 R@5=0.4243 R@10=0.5240 R@20=0.6280 R@50=0.7643 R@100=0.8479 R@200=0.9092 MRR=0.3303 k1=6.0 b=1.0 title_w=6.0 qtf=raw stem=True
+[04:19:37] bm25 [dev] R@1=0.2420 R@5=0.4341 R@10=0.5337 R@20=0.6346 R@50=0.7644 R@100=0.8498 R@200=0.9083 MRR=0.3380 k1=6.0 b=1.0 title_w=6.0 qtf=raw stem=True
+[04:20:39] wrote 19858 rows to submissions/bm25.csv
+[04:20:39] submissions/bm25.csv: format OK (19858 rows)
