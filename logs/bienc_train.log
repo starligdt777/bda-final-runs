@@ -1,0 +1,26 @@
+[04:43:33] training on 17950 instances; hard negatives from ['bm25']
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5764.47it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[04:45:58] epoch 0 step 50/843 loss 1.0649 in-batch acc 0.698 docs/batch 128 (144s)
+[04:48:24] epoch 0 step 100/843 loss 0.4201 in-batch acc 0.792 docs/batch 128 (291s)
+[04:50:51] epoch 0 step 150/843 loss 0.3671 in-batch acc 0.801 docs/batch 128 (437s)
+[04:53:18] epoch 0 step 200/843 loss 0.3150 in-batch acc 0.833 docs/batch 127 (584s)
+[04:55:44] epoch 0 step 250/843 loss 0.3378 in-batch acc 0.819 docs/batch 128 (731s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.89it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.89it/s]
+[04:57:14] saved checkpoint after epoch 0 to outputs/models/bienc_e5b (821s)
+[04:58:10] epoch 1 step 300/843 loss 0.2516 in-batch acc 0.864 docs/batch 128 (876s)
+[05:00:35] epoch 1 step 350/843 loss 0.2593 in-batch acc 0.857 docs/batch 128 (1022s)
+[05:03:02] epoch 1 step 400/843 loss 0.2540 in-batch acc 0.859 docs/batch 127 (1168s)
+[05:05:28] epoch 1 step 450/843 loss 0.2558 in-batch acc 0.865 docs/batch 128 (1315s)
+[05:07:56] epoch 1 step 500/843 loss 0.2515 in-batch acc 0.866 docs/batch 127 (1462s)
+[05:10:23] epoch 1 step 550/843 loss 0.2643 in-batch acc 0.854 docs/batch 128 (1609s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.85s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.85s/it]
+[05:10:59] saved checkpoint after epoch 1 to outputs/models/bienc_e5b (1645s)
+[05:12:50] epoch 2 step 600/843 loss 0.2210 in-batch acc 0.875 docs/batch 127 (1756s)
+[05:15:15] epoch 2 step 650/843 loss 0.2325 in-batch acc 0.874 docs/batch 127 (1901s)
+[05:17:41] epoch 2 step 700/843 loss 0.2187 in-batch acc 0.879 docs/batch 128 (2047s)
+[05:20:07] epoch 2 step 750/843 loss 0.2221 in-batch acc 0.879 docs/batch 128 (2193s)
+[05:22:33] epoch 2 step 800/843 loss 0.2111 in-batch acc 0.883 docs/batch 128 (2339s)
+[05:24:37] epoch 2 step 843/843 loss 0.2115 in-batch acc 0.878 docs/batch 60 (2463s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.84s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.84s/it]
+[05:24:40] saved checkpoint after epoch 2 to outputs/models/bienc_e5b (2466s)
