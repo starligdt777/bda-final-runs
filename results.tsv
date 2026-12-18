@@ -9,3 +9,5 @@
 2026-12-18 04:40:24	e5b_zs-concat	dev	R@1=0.2263 R@5=0.4224 R@10=0.5224 R@20=0.6190 R@50=0.7576 R@100=0.8439 R@200=0.9146 MRR=0.3255	model=intfloat/e5-base-v2 agg=concat
 2026-12-18 04:40:34	e5b_zs-mean	dev	R@1=0.1571 R@5=0.3395 R@10=0.4405 R@20=0.5546 R@50=0.7044 R@100=0.8073 R@200=0.8878 MRR=0.2499	model=intfloat/e5-base-v2 agg=mean
 2026-12-18 04:40:34	e5b_zs-max	dev	R@1=0.1776 R@5=0.3380 R@10=0.4395 R@20=0.5434 R@50=0.6776 R@100=0.7785 R@200=0.8678 MRR=0.2648	model=intfloat/e5-base-v2 agg=max
+2026-12-18 05:28:21	bienc_e5b	train	R@1=0.3707 R@5=0.6313 R@10=0.7412 R@20=0.8457 R@50=0.9431 R@100=0.9778 R@200=0.9935 MRR=0.4927	model=outputs/models/bienc_e5b agg=concat
+2026-12-18 05:28:29	bienc_e5b	dev	R@1=0.3298 R@5=0.5751 R@10=0.6849 R@20=0.7795 R@50=0.8888 R@100=0.9478 R@200=0.9780 MRR=0.4464	model=outputs/models/bienc_e5b agg=concat
