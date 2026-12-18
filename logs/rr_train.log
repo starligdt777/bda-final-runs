@@ -1,0 +1,27 @@
+[05:30:17] training reranker on 17950 groups (1 gold + 15 negatives from top-50 of 'hyb'), loss=listwise
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 5689.86it/s]
+[05:31:50] epoch 0 step 100/2244 loss 2.8746 group top1 acc 0.136 (92s)
+[05:33:21] epoch 0 step 200/2244 loss 2.5137 group top1 acc 0.231 (184s)
+[05:34:54] epoch 0 step 300/2244 loss 2.4061 group top1 acc 0.280 (276s)
+[05:36:28] epoch 0 step 400/2244 loss 2.1556 group top1 acc 0.359 (370s)
+[05:38:01] epoch 0 step 500/2244 loss 2.1968 group top1 acc 0.346 (463s)
+[05:39:34] epoch 0 step 600/2244 loss 2.1273 group top1 acc 0.357 (556s)
+[05:41:07] epoch 0 step 700/2244 loss 2.1263 group top1 acc 0.355 (650s)
+[05:42:41] epoch 0 step 800/2244 loss 1.9504 group top1 acc 0.421 (743s)
+[05:44:14] epoch 0 step 900/2244 loss 2.0561 group top1 acc 0.370 (836s)
+[05:45:48] epoch 0 step 1000/2244 loss 1.9122 group top1 acc 0.429 (930s)
+[05:47:20] epoch 0 step 1100/2244 loss 1.9465 group top1 acc 0.414 (1023s)
+[05:48:53] epoch 0 step 1200/2244 loss 1.9889 group top1 acc 0.416 (1115s)
+[05:50:26] epoch 0 step 1300/2244 loss 1.8804 group top1 acc 0.448 (1208s)
+[05:51:59] epoch 0 step 1400/2244 loss 1.9214 group top1 acc 0.417 (1301s)
+[05:53:32] epoch 0 step 1500/2244 loss 1.9151 group top1 acc 0.430 (1394s)
+[05:55:06] epoch 0 step 1600/2244 loss 1.8819 group top1 acc 0.441 (1488s)
+[05:56:39] epoch 0 step 1700/2244 loss 1.9121 group top1 acc 0.438 (1581s)
+[05:58:12] epoch 0 step 1800/2244 loss 1.8918 group top1 acc 0.415 (1674s)
+[05:59:45] epoch 0 step 1900/2244 loss 1.8153 group top1 acc 0.446 (1768s)
+[06:01:18] epoch 0 step 2000/2244 loss 1.9008 group top1 acc 0.407 (1860s)
+[06:02:51] epoch 0 step 2100/2244 loss 1.7650 group top1 acc 0.484 (1953s)
+[06:04:24] epoch 0 step 2200/2244 loss 1.8584 group top1 acc 0.453 (2047s)
+[06:05:05] epoch 0 step 2244/2244 loss 1.8745 group top1 acc 0.422 (2087s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.57it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.56it/s]
+[06:05:05] saved checkpoint after epoch 0 to outputs/models/rr_minilm (2088s)
