@@ -1,0 +1,23 @@
+[03:37:13] training on 17950 labelled instances; hard negatives from ['hyb4']
+[03:37:14] + 6170 pseudo-labelled instances from outputs/pseudo/final7.json
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 49/391 [00:00<00:02, 164.21it/s]Loading weights:  17%|█▋        | 66/391 [00:00<00:05, 62.38it/s] Loading weights:  19%|█▉        | 75/391 [00:01<00:05, 52.70it/s]Loading weights:  21%|██        | 82/391 [00:01<00:08, 37.56it/s]Loading weights:  22%|██▏       | 87/391 [00:01<00:08, 37.52it/s]Loading weights:  24%|██▎       | 92/391 [00:02<00:09, 31.52it/s]Loading weights:  25%|██▍       | 96/391 [00:02<00:09, 30.91it/s]Loading weights:  26%|██▋       | 103/391 [00:02<00:10, 27.05it/s]Loading weights:  28%|██▊       | 109/391 [00:02<00:09, 30.01it/s]Loading weights:  29%|██▉       | 113/391 [00:02<00:08, 31.58it/s]Loading weights:  30%|██▉       | 117/391 [00:03<00:13, 19.91it/s]Loading weights:  32%|███▏      | 126/391 [00:03<00:09, 27.68it/s]Loading weights:  33%|███▎      | 130/391 [00:03<00:10, 23.89it/s]Loading weights:  34%|███▍      | 134/391 [00:03<00:11, 21.78it/s]Loading weights:  35%|███▌      | 137/391 [00:04<00:13, 19.06it/s]Loading weights:  36%|███▌      | 140/391 [00:04<00:12, 19.62it/s]Loading weights:  37%|███▋      | 144/391 [00:04<00:13, 18.56it/s]Loading weights:  38%|███▊      | 150/391 [00:04<00:11, 21.15it/s]Loading weights:  39%|███▉      | 153/391 [00:04<00:10, 21.65it/s]Loading weights:  79%|███████▉  | 309/391 [00:04<00:00, 301.27it/s]Loading weights:  93%|█████████▎| 364/391 [00:05<00:00, 329.20it/s]Loading weights: 100%|██████████| 391/391 [00:05<00:00, 66.76it/s] 
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[03:47:24] epoch 0 step 50/704 loss 0.3165 in-batch acc 0.780 docs/batch 192 (521s)
+[03:56:12] epoch 0 step 100/704 loss 0.3312 in-batch acc 0.772 docs/batch 192 (1049s)
+[04:05:00] epoch 0 step 150/704 loss 0.3434 in-batch acc 0.775 docs/batch 192 (1577s)
+[04:13:53] epoch 0 step 200/704 loss 0.3345 in-batch acc 0.785 docs/batch 192 (2110s)
+[04:22:44] epoch 0 step 250/704 loss 0.3272 in-batch acc 0.785 docs/batch 190 (2641s)
+[04:31:38] epoch 0 step 300/704 loss 0.3104 in-batch acc 0.794 docs/batch 191 (3175s)
+[04:40:30] epoch 0 step 350/704 loss 0.3257 in-batch acc 0.780 docs/batch 192 (3707s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.61s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.61s/it]
+[04:45:18] saved checkpoint after epoch 0 to outputs/models/bienc_e5l_st (3995s)
+[04:49:21] epoch 1 step 400/704 loss 0.2477 in-batch acc 0.840 docs/batch 192 (4238s)
+[04:58:12] epoch 1 step 450/704 loss 0.2909 in-batch acc 0.804 docs/batch 192 (4769s)
+[05:07:03] epoch 1 step 500/704 loss 0.3011 in-batch acc 0.806 docs/batch 191 (5300s)
+[05:15:55] epoch 1 step 550/704 loss 0.2564 in-batch acc 0.823 docs/batch 192 (5832s)
+[05:24:48] epoch 1 step 600/704 loss 0.2698 in-batch acc 0.818 docs/batch 192 (6365s)
+[05:33:40] epoch 1 step 650/704 loss 0.2590 in-batch acc 0.818 docs/batch 192 (6897s)
+[05:42:30] epoch 1 step 700/704 loss 0.2595 in-batch acc 0.817 docs/batch 191 (7427s)
+[05:43:12] epoch 1 step 704/704 loss 0.2947 in-batch acc 0.812 docs/batch 192 (7469s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.74s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.74s/it]
+[05:43:23] saved checkpoint after epoch 1 to outputs/models/bienc_e5l_st (7480s)
