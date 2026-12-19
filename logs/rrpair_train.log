@@ -1,0 +1,27 @@
+[02:56:54] training reranker on 17950 groups (1 gold + 15 negatives from top-50 of 'hyb'), loss=pairwise
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  10%|▉         | 20/201 [00:00<00:01, 97.69it/s]Loading weights:  15%|█▍        | 30/201 [00:00<00:04, 41.69it/s]Loading weights:  18%|█▊        | 36/201 [00:01<00:07, 23.06it/s]Loading weights:  22%|██▏       | 45/201 [00:01<00:05, 30.86it/s]Loading weights:  25%|██▌       | 51/201 [00:01<00:06, 24.22it/s]Loading weights:  27%|██▋       | 55/201 [00:01<00:05, 25.22it/s]Loading weights:  31%|███       | 62/201 [00:02<00:04, 28.13it/s]Loading weights:  33%|███▎      | 66/201 [00:02<00:04, 27.88it/s]Loading weights:  35%|███▍      | 70/201 [00:02<00:05, 25.44it/s]Loading weights:  37%|███▋      | 74/201 [00:02<00:05, 23.72it/s]Loading weights:  39%|███▉      | 78/201 [00:02<00:05, 21.66it/s]Loading weights:  42%|████▏     | 84/201 [00:03<00:05, 23.27it/s]Loading weights:  45%|████▌     | 91/201 [00:03<00:03, 27.83it/s]Loading weights:  47%|████▋     | 94/201 [00:03<00:03, 27.77it/s]Loading weights:  50%|█████     | 101/201 [00:03<00:03, 25.31it/s]Loading weights:  52%|█████▏    | 104/201 [00:03<00:04, 20.98it/s]Loading weights:  53%|█████▎    | 107/201 [00:04<00:04, 22.20it/s]Loading weights:  59%|█████▊    | 118/201 [00:04<00:02, 33.81it/s]Loading weights:  61%|██████    | 122/201 [00:04<00:02, 29.07it/s]Loading weights:  63%|██████▎   | 126/201 [00:04<00:03, 23.40it/s]Loading weights:  64%|██████▍   | 129/201 [00:04<00:03, 19.07it/s]Loading weights:  67%|██████▋   | 135/201 [00:05<00:02, 24.41it/s]Loading weights:  70%|██████▉   | 140/201 [00:05<00:02, 22.35it/s]Loading weights:  71%|███████   | 143/201 [00:05<00:02, 23.06it/s]Loading weights:  73%|███████▎  | 147/201 [00:05<00:02, 23.79it/s]Loading weights:  76%|███████▌  | 152/201 [00:05<00:02, 24.16it/s]Loading weights:  77%|███████▋  | 155/201 [00:06<00:02, 20.43it/s]Loading weights:  80%|███████▉  | 160/201 [00:06<00:01, 24.38it/s]Loading weights:  81%|████████  | 163/201 [00:06<00:01, 21.31it/s]Loading weights:  84%|████████▍ | 169/201 [00:06<00:01, 24.36it/s]Loading weights:  86%|████████▌ | 173/201 [00:06<00:01, 26.39it/s]Loading weights:  88%|████████▊ | 176/201 [00:06<00:01, 24.78it/s]Loading weights:  91%|█████████ | 182/201 [00:07<00:00, 23.67it/s]Loading weights:  94%|█████████▎| 188/201 [00:07<00:00, 24.89it/s]Loading weights:  97%|█████████▋| 194/201 [00:07<00:00, 26.31it/s]Loading weights: 100%|██████████| 201/201 [00:07<00:00, 26.72it/s]
+[02:58:56] epoch 0 step 100/2244 loss 0.7478 group top1 acc 0.129 (94s)
+[03:00:21] epoch 0 step 200/2244 loss 0.6035 group top1 acc 0.225 (179s)
+[03:01:47] epoch 0 step 300/2244 loss 0.5814 group top1 acc 0.244 (265s)
+[03:03:14] epoch 0 step 400/2244 loss 0.4917 group top1 acc 0.326 (352s)
+[03:04:40] epoch 0 step 500/2244 loss 0.5249 group top1 acc 0.321 (438s)
+[03:06:05] epoch 0 step 600/2244 loss 0.4862 group top1 acc 0.334 (523s)
+[03:07:31] epoch 0 step 700/2244 loss 0.4959 group top1 acc 0.331 (609s)
+[03:08:57] epoch 0 step 800/2244 loss 0.4477 group top1 acc 0.404 (695s)
+[03:10:24] epoch 0 step 900/2244 loss 0.4873 group top1 acc 0.360 (782s)
+[03:11:50] epoch 0 step 1000/2244 loss 0.4311 group top1 acc 0.396 (868s)
+[03:13:16] epoch 0 step 1100/2244 loss 0.4445 group top1 acc 0.380 (953s)
+[03:14:42] epoch 0 step 1200/2244 loss 0.4595 group top1 acc 0.380 (1040s)
+[03:16:08] epoch 0 step 1300/2244 loss 0.4361 group top1 acc 0.417 (1126s)
+[03:17:35] epoch 0 step 1400/2244 loss 0.4326 group top1 acc 0.406 (1213s)
+[03:19:01] epoch 0 step 1500/2244 loss 0.4313 group top1 acc 0.421 (1299s)
+[03:20:28] epoch 0 step 1600/2244 loss 0.4250 group top1 acc 0.426 (1386s)
+[03:21:55] epoch 0 step 1700/2244 loss 0.4342 group top1 acc 0.421 (1472s)
+[03:23:21] epoch 0 step 1800/2244 loss 0.4251 group top1 acc 0.414 (1559s)
+[03:24:48] epoch 0 step 1900/2244 loss 0.4124 group top1 acc 0.431 (1645s)
+[03:26:14] epoch 0 step 2000/2244 loss 0.4340 group top1 acc 0.384 (1732s)
+[03:27:39] epoch 0 step 2100/2244 loss 0.3913 group top1 acc 0.465 (1817s)
+[03:29:05] epoch 0 step 2200/2244 loss 0.4163 group top1 acc 0.432 (1903s)
+[03:29:43] epoch 0 step 2244/2244 loss 0.4321 group top1 acc 0.400 (1941s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.83it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.81it/s]
+[03:29:43] saved checkpoint after epoch 0 to outputs/models/rr_minilm_pair (1941s)
