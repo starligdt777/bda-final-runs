@@ -1,0 +1,18 @@
+[06:59:40] training on 17950 labelled instances; hard negatives from ['hyb4']
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5520.62it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[07:08:20] epoch 0 step 50/550 loss 0.4080 in-batch acc 0.725 docs/batch 192 (518s)
+[07:17:10] epoch 0 step 100/550 loss 0.3977 in-batch acc 0.729 docs/batch 192 (1049s)
+[07:25:56] epoch 0 step 150/550 loss 0.3903 in-batch acc 0.726 docs/batch 192 (1575s)
+[07:34:45] epoch 0 step 200/550 loss 0.3736 in-batch acc 0.737 docs/batch 192 (2103s)
+[07:43:34] epoch 0 step 250/550 loss 0.4120 in-batch acc 0.713 docs/batch 192 (2633s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.60s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.60s/it]
+[07:48:58] saved checkpoint after epoch 0 to outputs/models/bienc_e5l_r4 (2956s)
+[07:52:20] epoch 1 step 300/550 loss 0.3171 in-batch acc 0.791 docs/batch 191 (3159s)
+[08:01:12] epoch 1 step 350/550 loss 0.3210 in-batch acc 0.775 docs/batch 192 (3691s)
+[08:10:00] epoch 1 step 400/550 loss 0.3408 in-batch acc 0.766 docs/batch 192 (4219s)
+[08:18:48] epoch 1 step 450/550 loss 0.3236 in-batch acc 0.779 docs/batch 191 (4747s)
+[08:27:38] epoch 1 step 500/550 loss 0.3207 in-batch acc 0.772 docs/batch 192 (5277s)
+[08:36:26] epoch 1 step 550/550 loss 0.3474 in-batch acc 0.766 docs/batch 190 (5805s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.75s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.75s/it]
+[08:36:37] saved checkpoint after epoch 1 to outputs/models/bienc_e5l_r4 (5815s)
