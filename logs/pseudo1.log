@@ -1,0 +1,4 @@
+[03:35:04] [dev] top-1 precision 0.405; margin >= 10.4477 keeps 611/2050 (29.8%) at precision 0.800
+[03:35:04] [dev] 611/2050 queries pseudo-labelled (29.8%)
+[03:35:04] [test] 5559/19858 queries pseudo-labelled (28.0%)
+[03:35:04] wrote 6170 labels to outputs/pseudo/final7.json
