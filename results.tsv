@@ -40,3 +40,4 @@
 2026-12-19 02:55:58	final7	dev	R@1=0.4049 R@5=0.6620 R@10=0.7571 R@20=0.8312 R@50=0.9302 R@100=0.9688 R@200=0.9883 MRR=0.5228	fuse=['rr5', 'rr4', 'rr_h3', 'hyb4'] w=[1.0, 0.05, 0.2, 10.0] method=z
 2026-12-19 03:33:28	rr_pair	dev	R@1=0.3361 R@5=0.5483 R@10=0.6629 R@20=0.7712 R@50=0.9005 MRR=0.4429	model=outputs/models/rr_minilm_pair cand=hyb depth=50
 2026-12-19 03:33:34	final_pair	dev	R@1=0.3834 R@5=0.6278 R@10=0.7244 R@20=0.8063 R@50=0.9005 R@100=0.9507 R@200=0.9785 MRR=0.4964	fuse=['rr_pair', 'hyb'] w=[1.0, 1.5] method=z
+2026-12-19 05:49:42	bienc_e5l_st	dev	R@1=0.4098 R@5=0.6463 R@10=0.7473 R@20=0.8366 R@50=0.9254 R@100=0.9620 R@200=0.9859 MRR=0.5215	model=outputs/models/bienc_e5l_st agg=concat
